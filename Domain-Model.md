@@ -1,18 +1,17 @@
-# Domain Model
 Students use Epekteino to register for classes prior to each term. Epekteino computes a best fit across students, instructors and class rooms.
-## Student
+# Student
 An individual who registers for and attends classes. Is a Person. 
 
 Has
 * graduation date - date, determines class rank (senior, junior, etc.)
 * classes - [class], the set of classes the student wishes to attend
-## Instructor
+# Instructor
 An individual who teaches a class. Is a Person.
 
 Has
 * classes - [class], zero or more classes taught this term
 
-## Class
+# Class
 An instance of a course, taught by a specific instructor, in a specific room, at a specific time in this term. Is a Course.
 
 Has
@@ -23,7 +22,7 @@ Has
 * minStudents - integer, minimum number of students
 * allowSplit - boolean, automatically create another class if interest exceeds maxStudents
 
-## Course
+# Course
 Subject matter taught by an instructor and learned by a student.
 
 Has
@@ -32,10 +31,10 @@ Has
 * syllabus - string, what a student should expect to do
 * prerequisites - [course], zero or more
 
-## Administrator
+# Administrator
 An individual who manages application data (classes, instructors, rooms). Is a Person.
 
-## Person
+# Person
 A general user of the application. 
 
 Has 
