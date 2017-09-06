@@ -1,4 +1,4 @@
 Welcome to the epekteino-app wiki!
 
-[Domain Model](Domain Model)  
+[Domain Model](domainmodel)  
 [Views](Views)
